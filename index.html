@@ -79,4 +79,20 @@
 
 </body>
 
+<script>
+    var display = document.getElementById("calcDisplay");
+
+    function addVal(val) {
+        if (display.value === "0" || display.value === "Error") {
+            display.value = val;
+        } else {
+            display.value = display.value + val;
+        }
+    }
+
+    function clearCalc() {
+        display.value = "0";
+    }
+</script>
+
 </html> <!--Code is Ended, Byee.-->
