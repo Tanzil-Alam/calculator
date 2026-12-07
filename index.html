@@ -93,6 +93,15 @@
     function clearCalc() {
         display.value = "0";
     }
+
+    function calculateResult() {
+        try {
+            var result = Function('"use strict";return (' + display.value + ')')();
+            display.value = result;
+        } catch (e) {
+            display.value = "Error";
+        }
+    }
 </script>
 
 </html> <!--Code is Ended, Byee.-->
