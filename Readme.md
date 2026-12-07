@@ -28,4 +28,8 @@ For making the calculation work without breaking the page, was hard for me. but 
 6, kept everything in one simple html file. it helps to see everything and solve erros more fast and easily
 
 # Demo
-for watching the demo, go to - 
+for watching the demo, go to - https://tanzil-alam.github.io/calculator/
+
+# Images
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ec23f563-848c-416a-8f6d-9f77cea224ea" />
